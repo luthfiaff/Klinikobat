@@ -1,0 +1,218 @@
+main > .container {
+    padding: 70px 15px 20px;
+}
+
+.footer {
+    background-color: #f5f5f5;
+    font-size: .9em;
+    height: 60px;
+}
+
+.footer > .container {
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.not-set {
+    color: #c55;
+    font-style: italic;
+}
+
+.table-responsive {
+    margin-bottom: 20px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch; /* Untuk scroll yang lebih mulus pada perangkat sentuh */
+}
+
+/* Tambahkan di file CSS kustom Anda */
+.table-responsive {
+    overflow-x: auto;
+}
+
+.table th, .table td {
+    text-align: center; /* Menyelaraskan teks di tengah */
+    vertical-align: middle; /* Menyelaraskan teks secara vertikal di tengah */
+}
+
+.table thead th {
+    background-color: #f4f4f4; /* Warna latar belakang header */
+    color: #333; /* Warna teks header */
+    font-weight: bold; /* Menebalkan teks header */
+}
+
+.table tbody tr:nth-of-type(odd) {
+    background-color: #f9f9f9; /* Warna latar belakang baris ganjil */
+}
+
+.table tbody tr:hover {
+    background-color: #e9ecef; /* Warna latar belakang saat hover */
+}
+
+.page-link {
+    padding: 8px 12px; /* Padding untuk link pagination */
+    border-radius: 4px; /* Sudut membulat */
+}
+
+.page-link.active {
+    background-color: #007bff; /* Warna latar belakang link aktif */
+    color: white; /* Warna teks link aktif */
+}
+
+.page-link.disabled {
+    color: #6c757d; /* Warna teks link disabled */
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 20px 0;
+    list-style: none;
+}
+
+.pagination .page-link {
+    padding: 0.5rem 1rem;
+    margin: 0 0.25rem;
+    border: 1px solid #dee2e6;
+    border-radius: 0.25rem;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.pagination .active .page-link {
+    background-color: #007bff;
+    color: #fff;
+    border-color: #007bff;
+}
+
+.pagination .disabled .page-link {
+    color: #6c757d;
+    pointer-events: none;
+    cursor: default;
+}
+
+.pagination .page-link:hover {
+    background-color: #e9ecef;
+}
+
+
+/* site.css or custom.css */
+.table-bordered {
+    border: 1px solid #ddd;
+}
+
+.table th, .table td {
+    text-align: center;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+#total-dashboard {
+    display: flex;
+    flex-wrap: wrap; /* Agar kontainer membungkus jika tidak muat dalam satu baris */
+    gap: 20px; /* Jarak antar kontainer */
+}
+
+.total-container {
+    flex: 1 1 calc(25% - 20px); /* Mengatur lebar kontainer dengan margin */
+    box-sizing: border-box; /* Memastikan padding dan border termasuk dalam lebar total */
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+@media (max-width: 768px) {
+    .total-container {
+        flex: 1 1 calc(50% - 20px); /* Lebar kontainer lebih lebar pada layar kecil */
+    }
+}
+
+@media (max-width: 480px) {
+    .total-container {
+        flex: 1 1 100%; /* Kontainer mengambil 100% lebar pada layar sangat kecil */
+    }
+}
+
+
+/* add sorting icons to gridview sort links */
+a.asc:after, a.desc:after {
+    content: '';
+    left: 3px;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border: solid 5px transparent;
+    margin: 4px 4px 2px 4px;
+    background: transparent;
+}
+
+a.asc:after {
+    border-bottom: solid 7px #212529;
+    border-top-width: 0;
+}
+
+a.desc:after {
+    border-top: solid 7px #212529;
+    border-bottom-width: 0;
+}
+
+.grid-view th {
+    white-space: nowrap;
+}
+
+.hint-block {
+    display: block;
+    margin-top: 5px;
+    color: #999;
+}
+
+.error-summary {
+    color: #a94442;
+    background: #fdf7f7;
+    border-left: 3px solid #eed3d7;
+    padding: 10px 20px;
+    margin: 0 0 15px 0;
+}
+
+/* align the logout "link" (button in form) of the navbar */
+.nav li > form > button.logout {
+    padding-top: 7px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+@media(max-width:767px) {
+    .nav li > form > button.logout {
+        display:block;
+        text-align: left;
+        width: 100%;
+        padding: 10px 0;
+    }
+}
+
+.nav > li > form > button.logout:focus,
+.nav > li > form > button.logout:hover {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.nav > li > form > button.logout:focus {
+    outline: none;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
