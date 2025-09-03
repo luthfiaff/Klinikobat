@@ -1,0 +1,6 @@
+.logo {
+    width: 100px; /* Set width and height to visualize the background image */
+    height: 100px;
+    background-image: url('../images/logo.png');
+    background-size: cover; /* Ensure the image covers the element */
+}
